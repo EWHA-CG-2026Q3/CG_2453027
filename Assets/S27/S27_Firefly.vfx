@@ -16,10 +16,10 @@ MonoBehaviour:
   - title: Base Loop
     position:
       serializedVersion: 2
-      x: 851
-      y: -1433
-      width: 475
-      height: 2277
+      x: 852
+      y: -1440
+      width: 2000
+      height: 968
     contents:
     - model: {fileID: 8926484042661614608}
       id: 0
@@ -38,9 +38,9 @@ MonoBehaviour:
   uiBounds:
     serializedVersion: 2
     x: 852
-    y: -1433
-    width: 474
-    height: 2394
+    y: -1440
+    width: 2000
+    height: 968
 --- !u!114 &114350483966674976
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -256,7 +256,7 @@ MonoBehaviour:
   - {fileID: 8926484042661614806}
   - {fileID: 8926484042661614887}
   - {fileID: 8926484042661614890}
-  m_UIPosition: {x: 877, y: -1086}
+  m_UIPosition: {x: 1384, y: -1372}
   m_UICollapsed: 0
   m_UISuperCollapsed: 0
   m_InputSlots:
@@ -451,7 +451,7 @@ MonoBehaviour:
   - {fileID: 8926484042661614820}
   - {fileID: 8926484042661614827}
   - {fileID: 8926484042661614866}
-  m_UIPosition: {x: 877, y: -187}
+  m_UIPosition: {x: 1894, y: -1373}
   m_UICollapsed: 0
   m_UISuperCollapsed: 0
   m_InputSlots: []
@@ -489,7 +489,7 @@ MonoBehaviour:
   - {fileID: 8926484042661614685}
   - {fileID: 8926484042661614830}
   - {fileID: 8926484042661614722}
-  m_UIPosition: {x: 877, y: 355}
+  m_UIPosition: {x: 2404, y: -1382}
   m_UICollapsed: 0
   m_UISuperCollapsed: 0
   m_InputSlots:
