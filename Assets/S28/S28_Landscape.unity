@@ -6334,6 +6334,10 @@ PrefabInstance:
       propertyPath: m_RenderPostProcessing
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 91739182451329235, guid: d6495d0fabd59489d8b917212bfb792e, type: 3}
+      propertyPath: m_VolumeLayerMask.m_Bits
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2161818256881001013, guid: d6495d0fabd59489d8b917212bfb792e, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.33255
@@ -6377,6 +6381,10 @@ PrefabInstance:
     - target: {fileID: 5554339417404877983, guid: d6495d0fabd59489d8b917212bfb792e, type: 3}
       propertyPath: m_Name
       value: SceneWalker
+      objectReference: {fileID: 0}
+    - target: {fileID: 8670879145851277837, guid: d6495d0fabd59489d8b917212bfb792e, type: 3}
+      propertyPath: m_HDR
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
